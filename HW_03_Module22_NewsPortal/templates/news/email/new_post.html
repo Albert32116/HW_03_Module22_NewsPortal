@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ post.title }}</title>
+</head>
+<body>
+    <h2>{{ post.title }}</h2>
+    <p>Здравствуй, {{ user.username }}. Новая статья в твоём любимом разделе!</p>
+    <p>{{ post.content|truncatechars:50 }}</p>
+    <p><a href="{{ post_url }}">Перейти к статье</a></p>
+</body>
+</html>

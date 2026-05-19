@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Новые статьи за неделю</title>
+</head>
+<body>
+    <h2>Здравствуй, {{ user.username }}!</h2>
+    <p>Новые статьи за неделю в разделе «{{ category.name }}»:</p>
+
+    <ul>
+        {% for post in posts %}
+            <li>
+                <a href="http://127.0.0.1:8000{% url 'news_detail' post.id %}">{{ post.title }}</a>
+                — {{ post.content|truncatechars:50 }}
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
